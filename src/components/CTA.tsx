@@ -16,7 +16,7 @@ const CTA = () => {
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
             Ready to join the{" "}
-            <span className="text-gradient-primary">movement?</span>
+            <span className="text-primary">movement?</span>
           </h2>
           <p className="text-muted-foreground text-lg mb-10 leading-relaxed">
             Be among the first African mothers to experience a platform truly built for you. Sign up for early access — it's completely free.
