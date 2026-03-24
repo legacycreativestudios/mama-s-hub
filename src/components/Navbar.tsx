@@ -16,7 +16,7 @@ const Navbar = () => {
     <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <a href="/" className="flex items-center gap-2">
-          <span className="text-2xl font-bold text-gradient-primary">Woddi</span>
+          <span className="text-2xl font-bold text-primary">Woddi</span>
           <span className="hidden sm:inline text-xs text-muted-foreground font-medium bg-muted px-2 py-0.5 rounded-full">GMN</span>
         </a>
 
@@ -30,7 +30,7 @@ const Navbar = () => {
 
         <div className="hidden md:flex items-center gap-3">
           <Button variant="ghost" size="sm" className="font-semibold">Log In</Button>
-          <Button size="sm" className="rounded-full px-6 font-semibold bg-gradient-pink hover:opacity-90 transition-opacity">Join Free</Button>
+          <Button size="sm" className="rounded-full px-6 font-semibold bg-primary text-primary-foreground hover:bg-primary/90">Join Free</Button>
         </div>
 
         <button className="md:hidden" onClick={() => setOpen(!open)}>
@@ -47,7 +47,7 @@ const Navbar = () => {
           ))}
           <div className="flex gap-2 pt-2">
             <Button variant="ghost" size="sm" className="font-semibold">Log In</Button>
-            <Button size="sm" className="rounded-full font-semibold bg-gradient-pink hover:opacity-90">Join Free</Button>
+            <Button size="sm" className="rounded-full font-semibold bg-primary text-primary-foreground hover:bg-primary/90">Join Free</Button>
           </div>
         </div>
       )}

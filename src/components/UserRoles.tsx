@@ -47,7 +47,7 @@ const UserRoles = () => {
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">For Everyone</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
             A role for{" "}
-            <span className="text-gradient-primary">every woman.</span>
+            <span className="text-primary">every woman.</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             Whether you're learning, teaching, selling, or sponsoring — Woddi has a place for you.

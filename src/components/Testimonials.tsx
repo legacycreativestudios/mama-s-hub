@@ -35,7 +35,7 @@ const Testimonials = () => {
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">Success Stories</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
             Hear from{" "}
-            <span className="text-gradient-primary">our mothers.</span>
+            <span className="text-primary">our mothers.</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             Real stories from real mothers across Nigeria and Africa.
@@ -59,7 +59,7 @@ const Testimonials = () => {
               </div>
               <p className="text-foreground leading-relaxed mb-6 text-sm italic">"{t.quote}"</p>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-pink flex items-center justify-center text-primary-foreground font-bold text-sm">
+                <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-primary-foreground font-bold text-sm">
                   {t.name.split(" ").map(n => n[0]).join("")}
                 </div>
                 <div>

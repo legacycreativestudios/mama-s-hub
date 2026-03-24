@@ -5,7 +5,7 @@ import { Play, ArrowRight } from "lucide-react";
 
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-hero min-h-[90vh] flex items-center">
+    <section className="relative overflow-hidden bg-muted/30 min-h-[90vh] flex items-center">
       {/* Decorative blobs */}
       <div className="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl" />
       <div className="absolute bottom-10 right-10 w-96 h-96 bg-secondary/10 rounded-full blur-3xl" />
@@ -23,14 +23,14 @@ const Hero = () => {
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.1] tracking-tight mb-6">
               Empowering{" "}
-              <span className="text-gradient-primary">African mothers</span>{" "}
+              <span className="text-primary">African mothers</span>{" "}
               with community, education & opportunities.
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mb-10 leading-relaxed">
               One super-app for education, community, finance, health, career, and commerce — beautifully designed to grow with you from pregnancy to raising teens.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="rounded-full px-8 text-base font-semibold shadow-lg shadow-primary/25 h-14 bg-gradient-pink hover:opacity-90 transition-opacity">
+              <Button size="lg" className="rounded-full px-8 text-base font-semibold shadow-lg shadow-primary/25 h-14 bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
                 Start Your Journey <ArrowRight className="w-5 h-5 ml-1" />
               </Button>
               <Button variant="outline" size="lg" className="rounded-full px-8 text-base font-semibold h-14 gap-2">
@@ -63,7 +63,7 @@ const Hero = () => {
             className="relative flex justify-center"
           >
             <div className="relative">
-              <div className="absolute -inset-4 rounded-[2rem] bg-gradient-pink opacity-20 blur-2xl" />
+              <div className="absolute -inset-4 rounded-[2rem] bg-primary opacity-20 blur-2xl" />
               <img
                 src={heroImage}
                 alt="African mother joyfully holding her baby"

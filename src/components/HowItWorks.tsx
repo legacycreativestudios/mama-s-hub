@@ -35,7 +35,7 @@ const HowItWorks = () => {
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">How It Works</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
             Your journey starts{" "}
-            <span className="text-gradient-primary">in minutes.</span>
+            <span className="text-primary">in minutes.</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             From sign-up to your personalised dashboard — it's seamless.
@@ -52,7 +52,7 @@ const HowItWorks = () => {
               transition={{ delay: i * 0.15, duration: 0.5 }}
               className="relative text-center"
             >
-              <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-pink mb-6 shadow-lg shadow-primary/20">
+              <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-primary mb-6 shadow-lg shadow-primary/20">
                 <s.icon className="w-9 h-9 text-primary-foreground" />
               </div>
               <div className="text-xs font-bold text-primary mb-2 uppercase tracking-widest">Step {s.step}</div>
