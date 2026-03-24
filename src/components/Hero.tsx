@@ -23,7 +23,7 @@ const Hero = () => {
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.1] tracking-tight mb-6">
               Empowering{" "}
-              <span className="text-gradient-primary">African mothers</span>{" "}
+              <span className="text-primary">African mothers</span>{" "}
               with community, education & opportunities.
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mb-10 leading-relaxed">
