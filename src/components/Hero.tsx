@@ -30,7 +30,7 @@ const Hero = () => {
               One super-app for education, community, finance, health, career, and commerce — beautifully designed to grow with you from pregnancy to raising teens.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="rounded-full px-8 text-base font-semibold shadow-lg shadow-primary/25 h-14 bg-gradient-pink hover:opacity-90 transition-opacity">
+              <Button size="lg" className="rounded-full px-8 text-base font-semibold shadow-lg shadow-primary/25 h-14 bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
                 Start Your Journey <ArrowRight className="w-5 h-5 ml-1" />
               </Button>
               <Button variant="outline" size="lg" className="rounded-full px-8 text-base font-semibold h-14 gap-2">
