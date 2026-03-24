@@ -35,7 +35,7 @@ const Testimonials = () => {
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">Success Stories</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
             Hear from{" "}
-            <span className="text-gradient-primary">our mothers.</span>
+            <span className="text-primary">our mothers.</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             Real stories from real mothers across Nigeria and Africa.
