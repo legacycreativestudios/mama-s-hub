@@ -16,7 +16,7 @@ const Navbar = () => {
     <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <a href="/" className="flex items-center gap-2">
-          <span className="text-2xl font-bold text-gradient-primary">Woddi</span>
+          <span className="text-2xl font-bold text-primary">Woddi</span>
           <span className="hidden sm:inline text-xs text-muted-foreground font-medium bg-muted px-2 py-0.5 rounded-full">GMN</span>
         </a>
 
