@@ -63,7 +63,7 @@ const Hero = () => {
             className="relative flex justify-center"
           >
             <div className="relative">
-              <div className="absolute -inset-4 rounded-[2rem] bg-gradient-pink opacity-20 blur-2xl" />
+              <div className="absolute -inset-4 rounded-[2rem] bg-primary opacity-20 blur-2xl" />
               <img
                 src={heroImage}
                 alt="African mother joyfully holding her baby"

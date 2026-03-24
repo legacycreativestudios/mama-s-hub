@@ -53,7 +53,7 @@ const Services = () => {
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">Specialised Services</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
             Beyond the{" "}
-            <span className="text-gradient-primary">basics.</span>
+            <span className="text-primary">basics.</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             Differentiated features that go far beyond a typical community app.

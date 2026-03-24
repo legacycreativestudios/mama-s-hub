@@ -90,7 +90,7 @@ const Features = () => {
               variants={item}
               className="group relative p-7 rounded-2xl border border-border bg-card hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1"
             >
-              <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${f.gradient} flex items-center justify-center mb-5`}>
+              <div className={`w-14 h-14 rounded-2xl ${f.bgColor} flex items-center justify-center mb-5`}>
                 <f.icon className={`w-7 h-7 ${f.iconColor}`} />
               </div>
               <h3 className="text-lg font-bold mb-2">{f.title}</h3>

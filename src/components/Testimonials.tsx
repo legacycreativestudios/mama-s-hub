@@ -59,7 +59,7 @@ const Testimonials = () => {
               </div>
               <p className="text-foreground leading-relaxed mb-6 text-sm italic">"{t.quote}"</p>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-pink flex items-center justify-center text-primary-foreground font-bold text-sm">
+                <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-primary-foreground font-bold text-sm">
                   {t.name.split(" ").map(n => n[0]).join("")}
                 </div>
                 <div>

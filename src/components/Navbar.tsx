@@ -47,7 +47,7 @@ const Navbar = () => {
           ))}
           <div className="flex gap-2 pt-2">
             <Button variant="ghost" size="sm" className="font-semibold">Log In</Button>
-            <Button size="sm" className="rounded-full font-semibold bg-gradient-pink hover:opacity-90">Join Free</Button>
+            <Button size="sm" className="rounded-full font-semibold bg-primary text-primary-foreground hover:bg-primary/90">Join Free</Button>
           </div>
         </div>
       )}

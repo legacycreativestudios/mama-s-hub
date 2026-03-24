@@ -27,7 +27,7 @@ const CTA = () => {
               placeholder="Enter your email"
               className="px-6 py-3.5 rounded-full border border-border bg-card text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring w-full"
             />
-            <Button size="lg" className="rounded-full px-8 font-semibold shadow-lg shadow-primary/25 bg-gradient-pink hover:opacity-90 transition-opacity whitespace-nowrap">
+            <Button size="lg" className="rounded-full px-8 font-semibold shadow-lg shadow-primary/25 bg-primary text-primary-foreground hover:bg-primary/90 transition-colors whitespace-nowrap">
               Get Early Access <ArrowRight className="w-4 h-4 ml-1" />
             </Button>
           </div>
