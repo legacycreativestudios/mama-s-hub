@@ -35,7 +35,7 @@ const HowItWorks = () => {
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">How It Works</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
             Your journey starts{" "}
-            <span className="text-gradient-primary">in minutes.</span>
+            <span className="text-primary">in minutes.</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             From sign-up to your personalised dashboard — it's seamless.
