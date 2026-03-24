@@ -1,103 +1,49 @@
 import { motion } from "framer-motion";
 import { BookOpen, Users, Wallet, ShoppingBag, HeartPulse, Briefcase } from "lucide-react";
 
-const features = [
-  {
-    icon: BookOpen,
-    title: "Education & Courses",
-    description: "Full LMS with 42+ curated courses on parenting, finance, health, and career. Earn certificates, track progress, and learn from local expert mentors.",
-    bgColor: "bg-primary/10",
-    iconColor: "text-primary",
-  },
-  {
-    icon: Users,
-    title: "Community & Forum",
-    description: "Join 500+ communities. Discuss parenting tips, share experiences, earn badges on the leaderboard, and connect with mothers who understand your journey.",
-    bgColor: "bg-secondary/10",
-    iconColor: "text-secondary",
-  },
-  {
-    icon: Wallet,
-    title: "Finance & Savings",
-    description: "Access digital savings groups (Ajo/Esusu), micro-loans from ₦10K–₦500K, and transparent financial tools built for women-led households.",
-    bgColor: "bg-success/10",
-    iconColor: "text-success",
-  },
-  {
-    icon: ShoppingBag,
-    title: "Marketplace & Commerce",
-    description: "Shop vetted baby care, maternity, and educational products from trusted local vendors. Full checkout with Paystack, tracking, and delivery confirmation.",
-    bgColor: "bg-warning/10",
-    iconColor: "text-warning",
-  },
-  {
-    icon: HeartPulse,
-    title: "Health & Telemedicine",
-    description: "Access 24 doctors, 100+ health articles, prenatal to mental wellness guides, and book video consultations — no matter where you are in Africa.",
-    bgColor: "bg-destructive/10",
-    iconColor: "text-destructive",
-  },
-  {
-    icon: Briefcase,
-    title: "Career & Mentorship",
-    description: "AI-powered mentor matching, flexible remote job listings, competitions with cash prizes, and professional development tailored for mothers.",
-    bgColor: "bg-secondary/10",
-    iconColor: "text-secondary",
-  },
+const pillars = [
+  { icon: BookOpen, title: "Education", color: "text-primary" },
+  { icon: Users, title: "Community", color: "text-secondary" },
+  { icon: Wallet, title: "Finance", color: "text-success" },
+  { icon: ShoppingBag, title: "Commerce", color: "text-warning" },
+  { icon: HeartPulse, title: "Health", color: "text-destructive" },
+  { icon: Briefcase, title: "Career", color: "text-secondary" },
 ];
-
-const container = {
-  hidden: {},
-  show: { transition: { staggerChildren: 0.1 } },
-};
-
-const item = {
-  hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
-};
 
 const Features = () => {
   return (
-    <section className="py-20 lg:py-28 bg-background" id="features">
+    <section className="py-16 lg:py-20 bg-background" id="features">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="text-center max-w-2xl mx-auto mb-16"
+          className="text-center mb-12"
         >
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">Six Integrated Pillars</span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
-            Everything she needs.{" "}
-            <span className="text-primary">One platform.</span>
+          <h2 className="text-3xl sm:text-4xl font-bold mt-3 mb-3">
+            Everything she needs. <span className="text-primary">One platform.</span>
           </h2>
-          <p className="text-muted-foreground text-lg">
-            Designed around the real life of an African mother — from pregnancy through raising teenagers.
+          <p className="text-muted-foreground max-w-lg mx-auto">
+            From pregnancy through raising teenagers — one trusted app that grows with her.
           </p>
         </motion.div>
 
-        <motion.div
-          variants={container}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true }}
-          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
-        >
-          {features.map((f) => (
+        <div className="flex flex-wrap justify-center gap-4 max-w-2xl mx-auto">
+          {pillars.map((p, i) => (
             <motion.div
-              key={f.title}
-              variants={item}
-              className="group relative p-7 rounded-2xl border border-border bg-card hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1"
+              key={p.title}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.06, duration: 0.3 }}
+              className="flex items-center gap-2.5 px-5 py-3 rounded-full border border-border bg-card hover:border-primary/30 transition-colors"
             >
-              <div className={`w-14 h-14 rounded-2xl ${f.bgColor} flex items-center justify-center mb-5`}>
-                <f.icon className={`w-7 h-7 ${f.iconColor}`} />
-              </div>
-              <h3 className="text-lg font-bold mb-2">{f.title}</h3>
-              <p className="text-muted-foreground leading-relaxed text-sm">{f.description}</p>
+              <p.icon className={`w-5 h-5 ${p.color}`} />
+              <span className="text-sm font-semibold text-foreground">{p.title}</span>
             </motion.div>
           ))}
-        </motion.div>
+        </div>
       </div>
     </section>
   );
