@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 const CTA = () => {
   return (
-    <section className="py-20 lg:py-28 bg-gradient-hero relative overflow-hidden">
+    <section className="py-20 lg:py-28 bg-muted/30 relative overflow-hidden">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl" />
       <div className="container mx-auto px-4 relative z-10">
         <motion.div
