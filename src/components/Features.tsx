@@ -70,7 +70,7 @@ const Features = () => {
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">Six Integrated Pillars</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4">
             Everything she needs.{" "}
-            <span className="text-gradient-primary">One platform.</span>
+            <span className="text-primary">One platform.</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             Designed around the real life of an African mother — from pregnancy through raising teenagers.
