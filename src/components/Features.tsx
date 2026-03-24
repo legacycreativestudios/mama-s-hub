@@ -2,12 +2,12 @@ import { motion } from "framer-motion";
 import { BookOpen, Users, Wallet, ShoppingBag, HeartPulse, Briefcase } from "lucide-react";
 
 const pillars = [
-  { icon: BookOpen, title: "Education", color: "text-primary" },
-  { icon: Users, title: "Community", color: "text-secondary" },
-  { icon: Wallet, title: "Finance", color: "text-success" },
-  { icon: ShoppingBag, title: "Commerce", color: "text-warning" },
-  { icon: HeartPulse, title: "Health", color: "text-destructive" },
-  { icon: Briefcase, title: "Career", color: "text-secondary" },
+  { icon: BookOpen, title: "Education", description: "42+ courses on parenting, finance, health & career with certificates.", color: "text-primary", bg: "bg-primary/10" },
+  { icon: Users, title: "Community", description: "500+ forums to share experiences and connect with other mothers.", color: "text-secondary", bg: "bg-secondary/10" },
+  { icon: Wallet, title: "Finance", description: "Digital savings groups (Ajo), micro-loans up to ₦500K.", color: "text-success", bg: "bg-success/10" },
+  { icon: ShoppingBag, title: "Commerce", description: "Shop vetted baby care & maternity products from local vendors.", color: "text-warning", bg: "bg-warning/10" },
+  { icon: HeartPulse, title: "Health", description: "Telemedicine, prenatal guides & mental wellness support.", color: "text-destructive", bg: "bg-destructive/10" },
+  { icon: Briefcase, title: "Career", description: "AI mentor matching, remote jobs & competitions with cash prizes.", color: "text-secondary", bg: "bg-secondary/10" },
 ];
 
 const Features = () => {
@@ -29,18 +29,23 @@ const Features = () => {
           </p>
         </motion.div>
 
-        <div className="flex flex-wrap justify-center gap-4 max-w-2xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
           {pillars.map((p, i) => (
             <motion.div
               key={p.title}
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.06, duration: 0.3 }}
-              className="flex items-center gap-2.5 px-5 py-3 rounded-full border border-border bg-card hover:border-primary/30 transition-colors"
+              className="flex items-start gap-3 p-4 rounded-xl border border-border bg-card hover:border-primary/30 transition-colors"
             >
-              <p.icon className={`w-5 h-5 ${p.color}`} />
-              <span className="text-sm font-semibold text-foreground">{p.title}</span>
+              <div className={`w-10 h-10 shrink-0 rounded-lg ${p.bg} flex items-center justify-center`}>
+                <p.icon className={`w-5 h-5 ${p.color}`} />
+              </div>
+              <div>
+                <h3 className="text-sm font-bold mb-0.5">{p.title}</h3>
+                <p className="text-xs text-muted-foreground leading-relaxed">{p.description}</p>
+              </div>
             </motion.div>
           ))}
         </div>
