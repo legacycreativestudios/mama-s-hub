@@ -4,31 +4,31 @@ import { ArrowRight } from "lucide-react";
 
 const CTA = () => {
   return (
-    <section className="py-20 lg:py-28 bg-muted/30 relative overflow-hidden">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl" />
+    <section className="py-16 lg:py-24 bg-white relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-1/3 h-full bg-brand-pink/5 skew-x-12 translate-x-1/4" />
       <div className="container mx-auto px-4 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="max-w-2xl mx-auto text-center"
+          className="max-w-3xl mx-auto text-center"
         >
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
-            Ready to join the{" "}
-            <span className="text-primary">movement?</span>
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-brand-dark tracking-tight">
+            Ready to join the <br />
+            <span className="text-brand-pink">movement?</span>
           </h2>
-          <p className="text-muted-foreground text-lg mb-10 leading-relaxed">
-            Be among the first African mothers to experience a platform truly built for you. Sign up for early access — it's completely free.
+          <p className="text-muted-foreground text-xl mb-12 leading-relaxed max-w-xl mx-auto">
+            Be among the first to experience a platform truly built for women. Sign up for early access — it's completely free.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-lg mx-auto">
             <input
               type="email"
               placeholder="Enter your email"
-              className="px-6 py-3.5 rounded-full border border-border bg-card text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring w-full"
+              className="px-8 py-4 rounded-full border-2 border-border bg-white text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-brand-pink w-full transition-colors font-medium"
             />
-            <Button size="lg" className="rounded-full px-8 font-semibold shadow-lg shadow-primary/25 bg-primary text-primary-foreground hover:bg-primary/90 transition-colors whitespace-nowrap">
-              Get Early Access <ArrowRight className="w-4 h-4 ml-1" />
+            <Button size="lg" className="rounded-full px-10 font-bold h-14 bg-brand-pink hover:bg-brand-pink/90 text-white border border-brand-pink shadow-none transition-all active:scale-95 whitespace-nowrap text-lg">
+              Get Early Access <ArrowRight className="w-5 h-5 ml-1" />
             </Button>
           </div>
           <p className="text-xs text-muted-foreground mt-4">No spam. Just updates on our launch. 💜</p>

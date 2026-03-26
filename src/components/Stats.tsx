@@ -1,16 +1,15 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: "50K+", label: "Active Mothers", trend: "+12% monthly" },
-  { value: "120K+", label: "Courses Completed", trend: "+23%" },
-  { value: "500+", label: "Active Communities", trend: "+8%" },
-  { value: "₦2.5M+", label: "Loans Disbursed", trend: "+15%" },
+  { value: "50K+", label: "Women Impacted" },
+  { value: "120K+", label: "Courses Completed" },
+  { value: "500+", label: "Active Communities" },
+  { value: "₦2.5M+", label: "Loans Disbursed" },
 ];
 
 const Stats = () => {
   return (
-    <section className="py-16 bg-primary relative overflow-hidden">
-      <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIxIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMSkiLz48L3N2Zz4=')] opacity-50" />
+    <section className="py-8 bg-white border-y border-brand-pink/10 relative overflow-hidden">
       <div className="container mx-auto px-4 relative z-10">
         <motion.div
           initial={{ opacity: 0 }}
@@ -22,15 +21,14 @@ const Stats = () => {
           {stats.map((s, i) => (
             <motion.div
               key={s.label}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1, duration: 0.4 }}
-              className="text-center"
+              className="text-center group"
             >
-              <div className="text-4xl lg:text-5xl font-bold text-primary-foreground mb-1">{s.value}</div>
-              <div className="text-primary-foreground/80 text-sm font-medium">{s.label}</div>
-              <div className="text-primary-foreground/50 text-xs mt-1">{s.trend}</div>
+              <div className="text-3xl lg:text-4xl font-bold text-brand-dark mb-1 group-hover:text-brand-pink transition-colors">{s.value}</div>
+              <div className="text-muted-foreground text-xs lg:text-sm font-bold uppercase tracking-widest">{s.label}</div>
             </motion.div>
           ))}
         </motion.div>
