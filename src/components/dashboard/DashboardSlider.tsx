@@ -9,21 +9,21 @@ import {
 const BANNERS = [
   {
     id: 1,
-    image: "/src/assets/banners/postnatal.png",
+    image: "/banners/postnatal.png",
     alt: "Postnatal Mastery Course",
     title: "Postnatal Mastery",
     subtitle: "Expert-led care for you and your baby",
   },
   {
     id: 2,
-    image: "/src/assets/banners/community.png",
+    image: "/banners/community.png",
     alt: "Global Mama Circle",
     title: "Global Mama Circle",
     subtitle: "Join the conversation in our global hub",
   },
   {
     id: 3,
-    image: "/src/assets/banners/wellness.png",
+    image: "/banners/wellness.png",
     alt: "Mama Wellness Resources",
     title: "Daily Wellness",
     subtitle: "Reimagined resources for the modern mama",

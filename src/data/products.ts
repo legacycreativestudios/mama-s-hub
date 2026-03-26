@@ -16,7 +16,7 @@ export const products: Product[] = [
     name: "Organic Bamboo Nursing Pads",
     price: 4500,
     merchant: "EcoMama Solutions",
-    image: "/src/assets/shop/organic_nursing_pads.png",
+    image: "/shop/organic_nursing_pads.png",
     category: "Maternal Care",
     description: "Ultra-soft, breathable, and highly absorbent nursing pads made from 100% organic bamboo. Designed for maximum comfort and leak protection.",
     features: [
@@ -37,7 +37,7 @@ export const products: Product[] = [
     name: "Pure Cotton Baby Swaddle Set",
     price: 12000,
     merchant: "Little Joys",
-    image: "/src/assets/shop/cotton_swaddle_set.png",
+    image: "/shop/cotton_swaddle_set.png",
     category: "Baby Essentials",
     description: "A premium set of three muslin swaddles made from GOTS-certified organic cotton. Perfect for newborns to ensure a restful sleep.",
     features: [
@@ -58,7 +58,7 @@ export const products: Product[] = [
     name: "Prenatal Multivitamin Gums",
     price: 8500,
     merchant: "WellnessHub",
-    image: "/src/assets/shop/prenatal_vitamins.png",
+    image: "/shop/prenatal_vitamins.png",
     category: "Nutrition",
     description: "Delicious and nutritious prenatal vitamins in gummy form. Contains essential Folic Acid, Iron, and Vitamin D for healthy fetal development.",
     features: [
@@ -79,7 +79,7 @@ export const products: Product[] = [
     name: "Postpartum Recovery Tea",
     price: 3200,
     merchant: "Herbal Healing",
-    image: "/src/assets/shop/recovery_tea.png",
+    image: "/shop/recovery_tea.png",
     category: "Self-Care",
     description: "A gentle herbal blend designed to support recovery and lactation after birth. Caffeine-free and naturally soothing.",
     features: [
@@ -100,7 +100,7 @@ export const products: Product[] = [
     name: "Smart Baby Monitor 2.0",
     price: 45000,
     merchant: "TechNest",
-    image: "/src/assets/shop/smart_baby_monitor.png",
+    image: "/shop/smart_baby_monitor.png",
     category: "Baby Essentials",
     description: "Next-generation baby monitor with HD video, night vision, and room temperature tracking. Includes a mobile app for remote viewing.",
     features: [
@@ -121,7 +121,7 @@ export const products: Product[] = [
     name: "Natural Stretch Mark Oil",
     price: 6800,
     merchant: "Pure Glow",
-    image: "/src/assets/shop/stretch_mark_oil.png",
+    image: "/shop/stretch_mark_oil.png",
     category: "Maternal Care",
     description: "A luxurious blend of Jojoba, Rosehip, and Almond oils to improve skin elasticity and reduce the appearance of stretch marks.",
     features: [
@@ -142,7 +142,7 @@ export const products: Product[] = [
     name: "Ergonomic Nursing Pillow",
     price: 18500,
     merchant: "Comfort Solutions",
-    image: "/src/assets/shop/nursing_pillow.png",
+    image: "/shop/nursing_pillow.png",
     category: "Maternal Care",
     description: "Expertly designed pillow to support correct breastfeeding posture and reduce strain on back and arms.",
     features: [
@@ -163,7 +163,7 @@ export const products: Product[] = [
     name: "Baby's First Library Set",
     price: 9500,
     merchant: "Early Readers",
-    image: "/src/assets/shop/baby_library_set.png",
+    image: "/shop/baby_library_set.png",
     category: "Baby Essentials",
     description: "A curated set of 5 board books focusing on high-contrast images and simple words to stimulate early brain development.",
     features: [
